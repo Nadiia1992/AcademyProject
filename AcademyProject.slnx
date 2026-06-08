@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="AcademyProject/AcademyProject.csproj" />
+  <Project Path="ClassLibrary1/AcademyGroup.csproj" />
+  <Project Path="classStudent/classStudent.csproj" />
+  <Project Path="Person/classPerson.csproj" />
+</Solution>
